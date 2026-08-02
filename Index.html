@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rahili Services | Professional Typing & PRO Services in Qatar</title>
+    <meta name="description" content="Rahili Services provides reliable typing, visa processing, document clearance, translation, business setup, and PRO services across Doha with fast, professional support.">
+    <meta name="keywords" content="Typing Center Qatar, PRO Services Doha, Visa Services Qatar, Translation Services Qatar, Document Clearance Qatar, Business Setup Qatar, Rahili Services, Umm Salal Muhammad, Qatar Government Services">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Rahili Services | Professional Typing & PRO Services">
+    <meta property="og:description" content="Fast, reliable typing and government services in Doha, Qatar.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.rahiliservices.qa">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind Config for Custom Colors & Fonts -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6CCB3D',
+                        darkGreen: '#2E7D32',
+                        dark: '#111111',
+                        lightBg: '#F5F7F9'
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        cairo: ['Cairo', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'premium': '0 10px 30px -10px rgba(46, 125, 50, 0.15)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS for Animations & Refinements -->
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+            background-color: #F5F7F9;
+        }
+
+        h1, h2, h3, h4, h5, h6, .arabic-text {
+            font-family: 'Cairo', sans-serif;
+        }
+
+        /* Fade-in Animation Classes */
+        .fade-in-up {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in-up.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Smooth scroll margin for sticky header */
+        html { scroll-padding-top: 80px; }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+            z-index: 100;
+            width: 60px;
+            height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.3s ease;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+        
+        /* Hero Pattern Background */
+        .hero-pattern {
+            background-color: #111111;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%232e7d32' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 10px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #6CCB3D; border-radius: 5px; }
+        ::-webkit-scrollbar-thumb:hover { background: #2E7D32; }
+    </style>
+</head>
+<body class="text-gray-800 antialiased overflow-x-hidden">
+
+    <!-- Top Bar -->
+    <div class="bg-darkGreen text-white py-2 text-sm hidden md:block">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex space-x-6">
+                <span><i class="fa-solid fa-clock mr-2"></i> Sat-Thu: 7:30AM-1:30PM & 3:30PM-9:30PM | Fri: 4:00PM-9:30PM</span>
+                <span><i class="fa-solid fa-location-dot mr-2"></i> Umm Salal Muhammad, Doha</span>
+            </div>
+            <div class="flex space-x-4 items-center">
+                <a href="mailto:rahiliservices@gmail.com" class="hover:text-primary transition"><i class="fa-solid fa-envelope mr-2"></i>rahiliservices@gmail.com</a>
+                <a href="tel:+97431318882" class="hover:text-primary transition font-bold"><i class="fa-solid fa-phone mr-2"></i>+974 31318882</a>
+                <div class="border-l border-white/30 pl-4 flex space-x-3">
+                    <a href="#" class="hover:text-primary"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="hover:text-primary"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="hover:text-primary"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50 w-full transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <!-- Logo area -->
+            <a href="#" class="flex items-center gap-3">
+                <img src="rahili%20logo.jpeg" alt="Rahili Services Logo" class="h-14 w-auto rounded-full object-contain shadow-sm border border-gray-100">
+                <div>
+                    <h1 class="text-xl md:text-2xl font-bold text-darkGreen leading-tight arabic-text">Rahili Services</h1>
+                    <span class="text-xs md:text-sm text-gray-500 font-cairo">الرحيلي للخدمات</span>
+                </div>
+            </a>
+
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex items-center space-x-8 font-medium">
+                <a href="#home" class="text-dark hover:text-primary transition">Home</a>
+                <a href="#about" class="text-dark hover:text-primary transition">About Us</a>
+                <a href="#services" class="text-dark hover:text-primary transition">Services</a>
+                <a href="#testimonials" class="text-dark hover:text-primary transition">Reviews</a>
+                <a href="#contact" class="bg-primary text-white px-6 py-2 rounded-full hover:bg-darkGreen transition shadow-lg shadow-primary/30">Contact Us</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="md:hidden text-3xl text-dark" id="mobile-menu-btn" aria-label="Toggle Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Menu (Hidden by default) -->
+        <div class="md:hidden hidden bg-white border-t border-gray-100 absolute w-full shadow-xl" id="mobile-menu">
+            <div class="flex flex-col px-4 py-4 space-y-4 text-center">
+                <a href="#home" class="mobile-link text-dark font-medium hover:text-primary">Home</a>
+                <a href="#about" class="mobile-link text-dark font-medium hover:text-primary">About Us</a>
+                <a href="#services" class="mobile-link text-dark font-medium hover:text-primary">Services</a>
+                <a href="#testimonials" class="mobile-link text-dark font-medium hover:text-primary">Reviews</a>
+                <a href="#contact" class="mobile-link bg-primary text-white px-6 py-3 rounded-full inline-block mx-auto">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="relative pt-20 pb-32 hero-pattern flex items-center min-h-[90vh]">
+        <!-- Gradient Overlay -->
+        <div class="absolute inset-0 bg-gradient-to-r from-dark via-dark/90 to-transparent"></div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="max-w-3xl text-white">
+                <span class="inline-block py-1 px-3 rounded-full bg-primary/20 text-primary border border-primary/30 text-sm font-semibold mb-6 animate-pulse">
+                    #1 Typing Center in Umm Salal
+                </span>
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6 arabic-text">
+                    Professional Typing & <span class="text-primary">Government Services</span> in Qatar
+                </h1>
+                <p class="text-lg md:text-xl text-gray-300 mb-10 leading-relaxed font-light">
+                    Rahili Services provides reliable typing, visa processing, document clearance, translation, business setup, and PRO services across Doha with fast, professional, and customer-focused support.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#services" class="bg-primary text-white text-center px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-darkGreen transition duration-300 shadow-lg shadow-primary/40 transform hover:-translate-y-1">
+                        Explore Services
+                    </a>
+                    <a href="https://wa.me/97431318882" target="_blank" class="bg-white/10 backdrop-blur-sm border border-white/30 text-white text-center px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-dark transition duration-300 flex items-center justify-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-xl text-green-400"></i> Chat on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Stats Overlay at bottom of hero -->
+        <div class="absolute -bottom-16 left-0 w-full px-4 z-20 hidden md:block">
+            <div class="container mx-auto">
+                <div class="bg-white rounded-2xl shadow-xl p-8 flex justify-around items-center border border-gray-100">
+                    <div class="text-center">
+                        <h4 class="text-4xl font-bold text-darkGreen mb-1">10+</h4>
+                        <p class="text-gray-500 font-medium">Years Experience</p>
+                    </div>
+                    <div class="w-px h-16 bg-gray-200"></div>
+                    <div class="text-center">
+                        <h4 class="text-4xl font-bold text-darkGreen mb-1">5k+</h4>
+                        <p class="text-gray-500 font-medium">Happy Clients</p>
+                    </div>
+                    <div class="w-px h-16 bg-gray-200"></div>
+                    <div class="text-center">
+                        <h4 class="text-4xl font-bold text-darkGreen mb-1">50+</h4>
+                        <p class="text-gray-500 font-medium">Services Offered</p>
+                    </div>
+                    <div class="w-px h-16 bg-gray-200"></div>
+                    <div class="text-center">
+                        <h4 class="text-4xl font-bold text-darkGreen mb-1">100%</h4>
+                        <p class="text-gray-500 font-medium">Client Satisfaction</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 bg-lightBg md:mt-10">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <!-- Image side -->
+                <div class="lg:w-1/2 relative fade-in-up">
+                    <div class="absolute inset-0 bg-primary/10 rounded-3xl transform translate-x-4 translate-y-4"></div>
+                    <img src="https://placehold.co/800x600/2E7D32/FFFFFF?text=Professional+Team" alt="Rahili Services Office" class="rounded-3xl relative z-10 w-full object-cover shadow-lg h-[450px]">
+                    
+                    <!-- Floating Badge -->
+                    <div class="absolute -bottom-6 -left-6 bg-white p-6 rounded-2xl shadow-premium z-20 border-l-4 border-primary">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-primary/10 p-3 rounded-full text-primary">
+                                <i class="fa-solid fa-award text-2xl"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-bold text-dark text-lg">Certified PRO</h5>
+                                <p class="text-sm text-gray-500">Govt. Approved Center</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Text side -->
+                <div class="lg:w-1/2 fade-in-up">
+                    <h4 class="text-primary font-bold tracking-wider uppercase mb-2">About Rahili Services</h4>
+                    <h2 class="text-3xl md:text-4xl font-bold text-dark mb-6 arabic-text">Your Trusted Partner for Corporate & Personal Documentation</h2>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Located in the heart of Umm Salal Muhammad, <strong>Rahili Services</strong> has grown to become one of Qatar's most reliable typing and document clearing centers. Our professional team is dedicated to simplifying complex government procedures for individuals and corporations alike.
+                    </p>
+                    <p class="text-gray-600 mb-8 leading-relaxed">
+                        Our mission is to provide smooth, transparent, and prompt services, ensuring your visas, company formations, and document attestations are handled with utmost precision and care, saving you valuable time and effort.
+                    </p>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-check-circle text-primary mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-dark mb-1">Expert Assistance</h5>
+                                <p class="text-sm text-gray-500">Up-to-date with Qatar laws</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i class="fa-solid fa-check-circle text-primary mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-dark mb-1">Fast Processing</h5>
+                                <p class="text-sm text-gray-500">Timely document delivery</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="tel:+97431318882" class="inline-flex items-center gap-3 bg-darkGreen text-white px-6 py-3 rounded-lg hover:bg-dark transition shadow-lg">
+                        <i class="fa-solid fa-phone-volume"></i> Speak to an Expert
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-24 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16 fade-in-up">
+                <h4 class="text-primary font-bold tracking-wider uppercase mb-2">Our Expertise</h4>
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4 arabic-text">Comprehensive Government & PRO Services</h2>
+                <p class="text-gray-500">Discover our wide range of professional services, crafted to meet every client's needs efficiently.</p>
+            </div>
+
+            <!-- Services Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-lightBg rounded-2xl p-6 border border-gray-100 hover:shadow-premium hover:-translate-y-2 transition duration-300 group fade-in-up">
+                    <div class="w-14 h-14 bg-white rounded-xl shadow-sm flex items-center justify-center text-primary text-2xl mb-6 group-hover:bg-primary group-hover:text-white transition">
+                        <i class="fa-solid fa-keyboard"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3 arabic-text">Typing Services</h3>
+                    <p class="text-gray-500 text-sm mb-4 line-clamp-2">Accurate and fast typing for all official Arabic and English government application forms.</p>
+                    <a href="#contact" class="text-darkGreen font-semibold text-sm inline-flex items-center group-hover:text-primary transition">Learn More <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="bg-lightBg rounded-2xl p-6 border border-gray-100 hover:shadow-premium hover:-translate-y-2 transition duration-300 group fade-in-up">
+                    <div class="w-14 h-14 bg-white rounded-xl shadow-sm flex items-center justify-center text-primary text-2xl mb-6 group-hover:bg-primary group-hover:text-white transition">
+                        <i class="fa-solid fa-passport"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3 arabic-text">Visa Processing</h3>
+                    <p class="text-gray-500 text-sm mb-4 line-clamp-2">Assistance with Family, Visit, Business, and Tourist visas. Hassle-free processing.</p>
+                    <a href="#contact" class="text-darkGreen font-semibold text-sm inline-flex items-center group-hover:text-primary transition">Learn More <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="bg-lightBg rounded-2xl p-6 border border-gray-100 hover:shadow-premium hover:-translate-y-2 transition duration-300 group fade-in-up">
+                    <div class="w-14 h-14 bg-white rounded-xl shadow-sm flex items-center justify-center text-primary text-2xl mb-6 group-hover:bg-primary group-hover:text-white transition">
+                        <i class="fa-solid fa-id-card"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3 arabic-text">QID Services</h3>
+                    <p class="text-gray-500 text-sm mb-4 line-clamp-2">Qatar ID renewal, issuance, and replacement services managed efficiently.</p>
+                    <a href="#contact" class="text-darkGreen font-semibold text-sm inline-flex items-center group-hover:text-primary transition">Learn More <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="bg-lightBg rounded-2xl p-6 border border-gray-100 hover:shadow-premium hover:-translate-y-2 transition duration-300 group fade-in-up">
+                    <div class="w-14 h-14 bg-white rounded-xl shadow-sm flex items-center justify-center text-primary text-2xl mb-6 group-hover:bg-primary group-hover:text-white transition">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3 arabic-text">Company Formation</h3>
+                    <p class="text-gray-500 text-sm mb-4 line-clamp-2">Complete business setup, CR issuance, Trade License, and Baladiya approvals.</p>
+                    <a href="#contact" class="text-darkGreen font-semibold text-sm inline-flex items-center group-hover:text-primary transition">Learn More <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="bg-lightBg rounded-2xl p-6 border border-gray-100 hover:shadow-premium hover:-translate-y-2 transition duration-300 group fade-in-up">
+                    <div class="w-14 h-14 bg-white rounded-xl shadow-sm flex items-center justify-center text-primary text-2xl mb-6 group-hover:bg-primary group-hover:text-white transition">
+                        <i class="fa-solid fa-file-contract"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3 arabic-text">Document Attestation</h3>
+                    <p class="text-gray-500 text-sm mb-4 line-clamp-2">Ministry of Foreign Affairs (MOFA) and Embassy attestations for educational/personal documents.</p>
+                    <a href="#contact" class="text-darkGreen font-semibold text-sm inline-flex items-center group-hover:text-primary transition">Learn More <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+                
+                <!-- Service 6 -->
+                <div class="bg-lightBg rounded-2xl p-6 border border-gray-100 hover:shadow-premium hover:-translate-y-2 transition duration-300 group fade-in-up">
+                    <div class="w-14 h-14 bg-white rounded-xl shadow-sm flex items-center justify-center text-primary text-2xl mb-6 group-hover:bg-primary group-hover:text-white transition">
+                        <i class="fa-solid fa-language"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3 arabic-text">Legal Translation</h3>
+                    <p class="text-gray-500 text-sm mb-4 line-clamp-2">Certified translation services for all official documents recognized by Qatar ministries.</p>
+                    <a href="#contact" class="text-darkGreen font-semibold text-sm inline-flex items-center group-hover:text-primary transition">Learn More <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+                
+                <!-- Service 7 -->
+                <div class="bg-lightBg rounded-2xl p-6 border border-gray-100 hover:shadow-premium hover:-translate-y-2 transition duration-300 group fade-in-up">
+                    <div class="w-14 h-14 bg-white rounded-xl shadow-sm flex items-center justify-center text-primary text-2xl mb-6 group-hover:bg-primary group-hover:text-white transition">
+                        <i class="fa-solid fa-user-doctor"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3 arabic-text">Medical Commission</h3>
+                    <p class="text-gray-500 text-sm mb-4 line-clamp-2">Booking appointments and typing forms for Medical Commission and Fingerprinting.</p>
+                    <a href="#contact" class="text-darkGreen font-semibold text-sm inline-flex items-center group-hover:text-primary transition">Learn More <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+                
+                <!-- Service 8 -->
+                <div class="bg-lightBg rounded-2xl p-6 border border-gray-100 hover:shadow-premium hover:-translate-y-2 transition duration-300 group fade-in-up">
+                    <div class="w-14 h-14 bg-white rounded-xl shadow-sm flex items-center justify-center text-primary text-2xl mb-6 group-hover:bg-primary group-hover:text-white transition">
+                        <i class="fa-solid fa-car"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dark mb-3 arabic-text">Traffic Services</h3>
+                    <p class="text-gray-500 text-sm mb-4 line-clamp-2">Assistance with driving license applications, vehicle registration renewal, and fine payments.</p>
+                    <a href="#contact" class="text-darkGreen font-semibold text-sm inline-flex items-center group-hover:text-primary transition">Learn More <i class="fa-solid fa-arrow-right ml-2 text-xs"></i></a>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12 fade-in-up">
+                <p class="text-gray-600 mb-4">Need help with Hukoomi, Metrash2, or other online portals?</p>
+                <a href="#contact" class="inline-block border-2 border-primary text-primary hover:bg-primary hover:text-white px-8 py-3 rounded-full font-semibold transition">View All Services</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-darkGreen relative overflow-hidden">
+        <!-- Background accents -->
+        <div class="absolute top-0 right-0 w-64 h-64 bg-primary rounded-full mix-blend-multiply filter blur-3xl opacity-20 -mr-20 -mt-20"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-white rounded-full mix-blend-multiply filter blur-3xl opacity-10 -ml-20 -mb-20"></div>
+
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="flex flex-col lg:flex-row items-center gap-12">
+                <div class="lg:w-1/3 text-white fade-in-up">
+                    <h4 class="text-primary font-bold tracking-wider uppercase mb-2">Why Rahili</h4>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 arabic-text">Excellence in Every Transaction</h2>
+                    <p class="text-gray-200 mb-8 font-light">We pride ourselves on delivering secure, fast, and highly accurate document processing, backed by years of experience in the Qatari public sector.</p>
+                </div>
+                
+                <div class="lg:w-2/3 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 w-full">
+                    <!-- Feature Cards -->
+                    <div class="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20 text-center text-white hover:bg-white/20 transition fade-in-up">
+                        <i class="fa-solid fa-bolt text-3xl text-primary mb-3"></i>
+                        <h5 class="font-semibold text-lg">Fast Processing</h5>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20 text-center text-white hover:bg-white/20 transition fade-in-up" style="transition-delay: 100ms;">
+                        <i class="fa-solid fa-tags text-3xl text-primary mb-3"></i>
+                        <h5 class="font-semibold text-lg">Affordable Prices</h5>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20 text-center text-white hover:bg-white/20 transition fade-in-up" style="transition-delay: 200ms;">
+                        <i class="fa-solid fa-shield-halved text-3xl text-primary mb-3"></i>
+                        <h5 class="font-semibold text-lg">Secure & Private</h5>
+                    </div>
+                    <div class="bg-white/10 backdrop-blur-md p-6 rounded-2xl border border-white/20 text-center text-white hover:bg-white/20 transition fade-in-up" style="transition-delay: 300ms;">
+                        <i class="fa-solid fa-headset text-3xl text-primary mb-3"></i>
+                        <h5 class="font-semibold text-lg">Govt. Expertise</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="py-24 bg-lightBg">
+        <div class="container mx-auto px-4">
+            <div class="text-center max-w-3xl mx-auto mb-16 fade-in-up">
+                <h4 class="text-primary font-bold tracking-wider uppercase mb-2">Testimonials</h4>
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-4 arabic-text">What Our Clients Say</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative fade-in-up">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-8 text-4xl text-gray-100"></i>
+                    <div class="flex text-yellow-400 text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Rahili Services handled my family visa application flawlessly. The staff is incredibly knowledgeable and saved me from multiple trips to the immigration office. Highly recommended!"</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-500">AK</div>
+                        <div>
+                            <h5 class="font-bold text-dark text-sm">Ahmed K.</h5>
+                            <span class="text-xs text-gray-500">Resident</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative fade-in-up" style="transition-delay: 100ms;">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-8 text-4xl text-gray-100"></i>
+                    <div class="flex text-yellow-400 text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"We use Rahili for all our company's PRO requirements. Their speed in processing CR renewals and employee visas is unmatched in Umm Salal area. Professional and affordable."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-500">SM</div>
+                        <div>
+                            <h5 class="font-bold text-dark text-sm">Sarah M.</h5>
+                            <span class="text-xs text-gray-500">Business Owner</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 relative fade-in-up" style="transition-delay: 200ms;">
+                    <i class="fa-solid fa-quote-right absolute top-6 right-8 text-4xl text-gray-100"></i>
+                    <div class="flex text-yellow-400 text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                    </div>
+                    <p class="text-gray-600 mb-6 italic">"Excellent service for typing Arabic contracts and MOFA attestation. Very helpful staff who guided me through the whole Hukoomi portal process when I was confused."</p>
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-gray-200 rounded-full flex items-center justify-center font-bold text-gray-500">JD</div>
+                        <div>
+                            <h5 class="font-bold text-dark text-sm">John D.</h5>
+                            <span class="text-xs text-gray-500">Expat</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-white relative">
+        <div class="container mx-auto px-4">
+            <div class="bg-dark rounded-3xl overflow-hidden shadow-2xl flex flex-col lg:flex-row fade-in-up">
+                
+                <!-- Contact Info -->
+                <div class="lg:w-1/3 bg-darkGreen text-white p-10 lg:p-12 relative overflow-hidden">
+                    <div class="absolute -bottom-10 -left-10 w-40 h-40 bg-white opacity-5 rounded-full"></div>
+                    <div class="absolute top-10 -right-10 w-32 h-32 bg-primary opacity-20 rounded-full"></div>
+                    
+                    <h3 class="text-3xl font-bold mb-2 relative z-10 arabic-text">Get in Touch</h3>
+                    <p class="text-gray-200 mb-10 text-sm font-light relative z-10">Visit our office or drop us a message. We are here to assist you with all your governmental needs.</p>
+                    
+                    <div class="space-y-8 relative z-10">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot text-primary"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-lg">Our Office</h5>
+                                <p class="text-gray-300 text-sm mt-1">Umm Salal Muhammad,<br>Doha, Qatar</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-phone text-primary"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-lg">Call / WhatsApp</h5>
+                                <a href="tel:+97431318882" class="text-gray-300 text-sm mt-1 hover:text-white transition block">+974 31318882</a>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-envelope text-primary"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-lg">Email Us</h5>
+                                <a href="mailto:rahiliservices@gmail.com" class="text-gray-300 text-sm mt-1 hover:text-white transition block">rahiliservices@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-clock text-primary"></i>
+                            </div>
+                            <div>
+                                <h5 class="font-semibold text-lg">Working Hours</h5>
+                                <p class="text-gray-300 text-sm mt-1">Sat &ndash; Thu: 7:30 AM &ndash; 1:30 PM, 3:30 PM &ndash; 9:30 PM<br>Friday: 4:00 PM &ndash; 9:30 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form & Map -->
+                <div class="lg:w-2/3 bg-white p-10 lg:p-12">
+                    <form id="contactForm" onsubmit="event.preventDefault(); alert('Thank you for your message! We will get back to you shortly.'); this.reset();" class="mb-10">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                                <input type="text" required class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" required class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition" placeholder="+974 XXXXXXXX">
+                            </div>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Service Required</label>
+                            <select class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition bg-white">
+                                <option>Typing & Forms</option>
+                                <option>Visa Services</option>
+                                <option>Company Formation</option>
+                                <option>Translation</option>
+                                <option>Other PRO Services</option>
+                            </select>
+                        </div>
+                        <div class="mb-6">
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea rows="4" required class="w-full px-4 py-3 rounded-lg border border-gray-200 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition" placeholder="How can we help you?"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-primary hover:bg-darkGreen text-white font-bold py-3 px-6 rounded-lg transition duration-300 shadow-md">
+                            Send Message
+                        </button>
+                    </form>
+
+                    <!-- Google Map Placeholder (Using a generic embed map focused on Doha/Umm Salal for visual completeness) -->
+                    <div class="w-full h-64 rounded-xl overflow-hidden shadow-inner border border-gray-100">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m3!1d115437.05191834958!2d51.3413998908865!3d25.411649938446215!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45dcaf680a6125%3A0xe54fb797c2ffc66!2sUmm%20Salal%20Muhammed%2C%20Qatar!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white pt-20 pb-10 border-t-4 border-primary">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-16">
+                <!-- Brand -->
+                <div>
+                    <a href="#" class="flex items-center gap-3 mb-6">
+                        <img src="rahili%20logo.jpeg" alt="Rahili Services Logo" class="h-12 w-auto rounded-full object-contain border border-white/20">
+                        <div>
+                            <h3 class="text-xl font-bold text-white leading-tight arabic-text">Rahili Services</h3>
+                        </div>
+                    </a>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">
+                        Your trusted partner in Qatar for typing, PRO services, visas, and documentation. Fast, secure, and professional.
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-primary transition"><i class="fa-brands fa-whatsapp"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2 inline-block">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#home" class="text-gray-400 hover:text-primary transition text-sm flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-primary"></i> Home</a></li>
+                        <li><a href="#about" class="text-gray-400 hover:text-primary transition text-sm flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-primary"></i> About Us</a></li>
+                        <li><a href="#services" class="text-gray-400 hover:text-primary transition text-sm flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-primary"></i> All Services</a></li>
+                        <li><a href="#testimonials" class="text-gray-400 hover:text-primary transition text-sm flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-primary"></i> Reviews</a></li>
+                        <li><a href="#contact" class="text-gray-400 hover:text-primary transition text-sm flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-primary"></i> Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2 inline-block">Top Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition text-sm flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-primary"></i> Visa Processing</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition text-sm flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-primary"></i> Typing Services</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition text-sm flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-primary"></i> Company Formation</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition text-sm flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-primary"></i> Legal Translation</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-primary transition text-sm flex items-center"><i class="fa-solid fa-chevron-right text-xs mr-2 text-primary"></i> Document Attestation</a></li>
+                    </ul>
+                </div>
+
+                <!-- Newsletter / Contact -->
+                <div>
+                    <h4 class="text-lg font-bold mb-6 border-b border-gray-700 pb-2 inline-block">Newsletter</h4>
+                    <p class="text-gray-400 text-sm mb-4">Subscribe to get the latest updates on Qatar visa laws and government services.</p>
+                    <form onsubmit="event.preventDefault(); alert('Subscribed!');" class="flex mb-4">
+                        <input type="email" placeholder="Email Address" required class="w-full px-4 py-2 bg-white/10 border border-gray-600 rounded-l-lg focus:outline-none focus:border-primary text-sm text-white">
+                        <button type="submit" class="bg-primary hover:bg-darkGreen px-4 py-2 rounded-r-lg transition">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Copyright & Legal -->
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm text-center md:text-left mb-4 md:mb-0">
+                    &copy; 2026 Rahili Services. All Rights Reserved.
+                </p>
+                <div class="flex space-x-6 text-sm">
+                    <a href="#" class="text-gray-500 hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="text-gray-500 hover:text-white transition">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp -->
+    <a href="https://wa.me/97431318882" target="_blank" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Structured Data (Schema.org) for Local Business SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Rahili Services",
+      "image": "", 
+      "description": "Professional Typing, Visa Processing, Document Clearance, and PRO Services in Doha, Qatar.",
+      "telephone": "+97431318882",
+      "email": "rahiliservices@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Umm Salal Muhammad",
+        "addressRegion": "Doha",
+        "addressCountry": "QA"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "07:30",
+          "closes": "13:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Saturday",
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday"
+          ],
+          "opens": "15:30",
+          "closes": "21:30"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Friday",
+          "opens": "16:00",
+          "closes": "21:30"
+        }
+      ],
+      "url": "https://www.rahiliservices.qa"
+    }
+    </script>
+
+    <!-- JavaScript for Interactions -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // Mobile Menu Toggle
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            const mobileLinks = document.querySelectorAll('.mobile-link');
+            const icon = btn.querySelector('i');
+
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+                if(menu.classList.contains('hidden')) {
+                    icon.classList.remove('fa-xmark');
+                    icon.classList.add('fa-bars');
+                } else {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-xmark');
+                }
+            });
+
+            // Close mobile menu on link click
+            mobileLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    menu.classList.add('hidden');
+                    icon.classList.remove('fa-xmark');
+                    icon.classList.add('fa-bars');
+                });
+            });
+
+            // Sticky Navbar styling on scroll
+            const navbar = document.getElementById('navbar');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    navbar.classList.add('py-2', 'shadow-lg');
+                    navbar.classList.remove('py-3', 'shadow-md');
+                } else {
+                    navbar.classList.add('py-3', 'shadow-md');
+                    navbar.classList.remove('py-2', 'shadow-lg');
+                }
+            });
+
+            // Scroll Animation Observer (Intersection Observer)
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target); // Run once
+                    }
+                });
+            }, observerOptions);
+
+            const fadeElements = document.querySelectorAll('.fade-in-up');
+            fadeElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
